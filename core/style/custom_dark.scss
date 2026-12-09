@@ -1,0 +1,178 @@
+/*-- scss:defaults --*/
+
+@import url("https://fonts.googleapis.com/css?family=Roboto:400,500,700&display=swap");
+@import url("https://fonts.googleapis.com/css?family=Roboto+Mono|Fira+Mono&display=swap");
+
+/* Core dark palette */
+$body-bg: #121212;
+$body-color: #d8d8d8;
+$link-color: #4cc9f0;
+$code-color: #d6e4ff;
+$code-bg: rgba(255, 255, 255, 0.06);
+$code-block-bg: rgba(255, 255, 255, 0.04);
+$code-block-border-left: rgba(255, 255, 255, 0.16);
+
+/* Optional accents */
+:root {
+  --teal-italic: #42b7c8;
+  --accent-orange: #ff8a3d;
+  --accent-teal: #42b7c8;
+}
+
+/*-- scss:rules --*/
+
+/* Do NOT use brightness() here */
+body {
+  background-color: $body-bg;
+  color: $body-color;
+}
+
+/* bibliography spacing */
+div.csl-entry {
+  clear: both;
+  margin-bottom: 10px;
+}
+
+/* footer */
+.nav-footer-center {
+  min-height: 0 !important;
+}
+
+.nav-footer {
+  background-color: #121212;
+  color: $body-color;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.nav-footer a {
+  color: $body-color;
+}
+
+/* icons */
+.bi-heart-fill {
+  color: #8b1e1e;
+}
+
+/* sidebar */
+.sidebar,
+.sidebar-navigation {
+  background-color: #181818 !important;
+}
+
+.sidebar-navigation li a {
+  line-height: 1.75;
+  color: $body-color;
+  font-size: 14px;
+}
+
+.sidebar-navigation li a:hover,
+.sidebar-navigation li a:focus {
+  color: #ffffff;
+}
+
+/* search box */
+.aa-Autocomplete .aa-Form,
+.aa-DetachedFormContainer .aa-Form {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  color: $body-color;
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+/* code */
+pre code {
+  padding-left: 5%;
+}
+
+pre code.sourceCode {
+  padding-left: 0;
+}
+
+.downlit code a:any-link {
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.35);
+}
+
+/* sidebar text sizing */
+.sidebar-item {
+  font-size: 0.9rem;
+
+  a {
+    font-size: inherit;
+  }
+}
+
+.sidebar-item .sidebar-item {
+  font-size: 0.85rem;
+}
+
+.sidebar-title {
+  font-size: 18px;
+}
+
+/* emphasis */
+p strong, li strong {
+  color: #ff8a3d;
+  font-weight: 800;
+}
+
+p em, li em {
+  color: var(--teal-italic);
+}
+
+
+/* Global Dark Reader–style filter */
+html {
+  filter: brightness(0.7) contrast(0.9);
+}
+
+/* Aggressively saturated variables to survive global brightness reduction */
+:root {
+  --quarto-hl-kw-color: #00e5ff; /* Keywords - highly saturated teal */
+  --quarto-hl-st-color: #66d9ef; /* Strings - light bright blue */
+  --quarto-hl-vs-color: #66d9ef; /* Verbatim strings */
+  --quarto-hl-fu-color: #ffaa66; /* Functions - brightened orange */
+  --quarto-hl-at-color: #ffaa66; /* Attributes */
+  --quarto-hl-al-color: #ff5555; /* Alerts/Errors */
+  --quarto-hl-er-color: #ff5555; 
+  --quarto-hl-co-color: #a0a0a0; /* Comments - lifted gray to remain visible */
+  --quarto-hl-cv-color: #a0a0a0; 
+  --quarto-hl-dt-color: #ffffff; /* Data types - pure white */
+  --quarto-hl-va-color: #ffffff; /* Variables */
+  --quarto-hl-op-color: #e0e0e0; /* Operators */
+  --quarto-hl-bu-color: #00e5ff; /* Built-ins */
+  --quarto-hl-ch-color: #66d9ef; /* Characters */
+  --quarto-hl-dv-color: #ffaa66; /* Decimals/Values */
+  --quarto-hl-fl-color: #ffaa66; /* Floats */
+  --quarto-hl-im-color: #ffffff; /* Imports */
+  --quarto-hl-in-color: #a0a0a0; /* Information */
+  --quarto-hl-ot-color: #66d9ef; /* Others */
+  --quarto-hl-pp-color: #ffaa66; /* Preprocessors */
+  --quarto-hl-sc-color: #ffffff; /* Special characters */
+  --quarto-hl-ss-color: #66d9ef; /* Special strings */
+  --quarto-hl-wa-color: #ffaa66; /* Warnings */
+}
+
+/* Fallback isolation to force overrides if Quarto variables fail to cascade */
+pre.sourceCode span.kw, pre.sourceCode span.dt, pre.sourceCode span.bu { color: var(--quarto-hl-kw-color) !important; }
+pre.sourceCode span.st, pre.sourceCode span.vs, pre.sourceCode span.ss { color: var(--quarto-hl-st-color) !important; }
+pre.sourceCode span.fu, pre.sourceCode span.at { color: var(--quarto-hl-fu-color) !important; }
+pre.sourceCode span.co, pre.sourceCode span.cv { color: var(--quarto-hl-co-color) !important; font-style: italic; }
+pre.sourceCode span.va, pre.sourceCode span.op { color: var(--quarto-hl-va-color) !important; }
+
+/* Foundational text color for all un-annotated code, pseudocode, and punctuation */
+pre,
+code,
+pre > code,
+div.sourceCode,
+.sourceCode pre,
+pre.sourceCode code {
+  color: #e0e0e0 !important;
+}
+
+/* Establish the base luminous text color for explicitly declared language blocks */
+div.sourceCode,
+pre.sourceCode,
+code.sourceCode,
+pre.sourceCode > code.sourceCode > span {
+  color: #e0e0e0 !important;
+}

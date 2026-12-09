@@ -1,0 +1,9 @@
+---
+title: "`MATLAB` Simulation and Computing"
+title-block-banner: true
+subtitle: The foundational and most widely used computing substrate ever, or at least in universities and legacies subjects that is. 
+author: 
+    - name: "Bui Gia Khanh"
+      affiliations: 
+        - name: RHINELAB UNIG-01, MTAIL, Modelling-theoretic and Artificial Intelligence Research Laboratory 
+---

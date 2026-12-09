@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Introduction",
+    "section": "",
+    "text": "0.1 Template discussion\nThis template is easy to understand, as it has been the Quarto backbone for almost everyone now. In future time, to interpret Quarto documentation and its feature in usage, perhaps we can utilize it to great effect and start with standardization of the usage of this template modification, but so far, we will use this. To compile and preview Quarto, view the Getting Started page of the Quarto documentation and install it locally. When pushed onto GitLab, the runners here already had an image of quarto, so you do not have to worry on such.\nAll contents are currently in /core, with the _quarto.yml holding organizational at the folder’s root content rendering. Since it is a book template, there is no hidden mechanism i.e. no hidden link without declaration. Another template of specificity would be included soon as far as we consider website project format. For now, without change, most contents would be stored in \\content. About part and chapter, please also refer to the documentation. An easy explanation for that is rather just ‘organization template only’ for files in a book, with parts being highest of individual chapters, so to speak. Technical information can all be found in the documentation itself.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "content/indie.html",
+    "href": "content/indie.html",
+    "title": "2  Fixture",
+    "section": "",
+    "text": "Nothing specific here.",
+    "crumbs": [
+      "Directive",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Fixture</span>"
+    ]
+  }
+]
